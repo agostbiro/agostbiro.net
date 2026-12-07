@@ -218,7 +218,7 @@ It contains the theorem that regular languages are closed under reversal, which 
 The proof will contain some unfamiliar syntax, but under the hood it's just a program.
 In fact, the proof is accepted if the program compiles.
 
-Below is a figure laying out the components of the program. The full code can be found on [GitHub](https://github.com/agostbiro/my-lean/tree/main/theory-of-computation/TheoryOfComputation/Chapter1_Problem32).
+Below is a figure laying out the components of the program. The full code can be found on [GitHub](https://github.com/agostbiro/anatomy-of-lean-proof/tree/main/AnatomyOfLeanProof).
 
 ![Diagram of the three files of the Lean code and the dependencies between their definitions and theorems](./assets/proof-structure.svg "The specification and the implementation meet in the proof")
 
@@ -1466,7 +1466,7 @@ run_invariant (carryIn := false) wLE (carryOut := false)
 This concludes the proof of the `adderDFA_accepts_B_reverse` theorem.
 
 The Lean proof takes roughly the same steps, but it's about a dozen lines long, so we will not go through it in detail here.
-However, it's a good idea at this point to check out the [code](https://github.com/agostbiro/my-lean/blob/main/theory-of-computation/TheoryOfComputation/Chapter1_Problem32/Proof.lean) and step through it yourself, so you can see the proof unfold interactively.
+However, it's a good idea at this point to check out the [code](https://github.com/agostbiro/anatomy-of-lean-proof/blob/main/AnatomyOfLeanProof/Proof.lean) and step through it yourself, so you can see the proof unfold interactively.
 
 ##### From Acceptance to Regularity
 
@@ -1533,7 +1533,7 @@ We pass this function `B_reverse_isRegular`, and we get back a term with type `B
 ## Outro
 
 We set out to show that the language $B$ is regular, and we now have a proof that Lean accepts.
-You can verify this yourself by checking out the [code](https://github.com/agostbiro/my-lean/blob/main/theory-of-computation/TheoryOfComputation/Chapter1_Problem32/Proof.lean) and compiling it.
+You can verify this yourself by checking out the [code](https://github.com/agostbiro/anatomy-of-lean-proof/blob/main/AnatomyOfLeanProof/Proof.lean) and compiling it.
 
 Along with our proof, we've also created a formally verified implementation of a DFA.
 The implementation is in Lean, which is pretty fast, as it compiles to C, but we could also implement the DFA in another language such as Rust and keep only the spec and the proofs in Lean.[^13]
